@@ -1,0 +1,27 @@
+# Python local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+
+# Never commit API keys or local secrets
+.env
+.env.*
+!.env.example
+*credentials*.json
+*secret*.json
+
+# Research data (may contain participant narratives)
+data/
+
+# Generated evaluation reports / raw results
+results/
+outputs/
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

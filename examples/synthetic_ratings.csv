@@ -1,0 +1,11 @@
+case_id,dimension,human_score,ai_score,ai_reason
+S01,meaning_making,3,3,가상 설명 A
+S02,meaning_making,2,3,가상 설명 B
+S03,meaning_making,1,1,가상 설명 C
+S04,meaning_making,0,1,가상 설명 D
+S05,meaning_making,2,2,가상 설명 E
+S01,agency,1,1,가상 설명 F
+S02,agency,0,0,가상 설명 G
+S03,agency,2,1,가상 설명 H
+S04,agency,3,3,가상 설명 I
+S05,agency,2,2,가상 설명 J
