@@ -1,0 +1,33 @@
+{
+  "by_dimension": {
+    "agency": {
+      "cases": 2,
+      "needs_review": 2
+    },
+    "meaning_making": {
+      "cases": 2,
+      "needs_review": 2
+    }
+  },
+  "completed_rating_attempts": 16,
+  "created_at_utc": "2026-12-02T01:25:22.794289+00:00",
+  "cross_model_exact_agreement_pct": 25.0,
+  "cross_model_mae": 1.125,
+  "data_classification": "synthetic_aggregate_only",
+  "human_review_queue_count": 4,
+  "matched_a_b_runs": 8,
+  "model_ids": {
+    "A": "MOCK_A_NO_LLM",
+    "B": "MOCK_B_NO_LLM"
+  },
+  "note": "Synthetic demonstration; not real AI accuracy, validation, or psychological evidence.",
+  "participant_data_included": false,
+  "prompt_version": "pilot-v1-independent",
+  "real_model_inference": false,
+  "repeats_per_agent": 2,
+  "report_schema": "narrativeai_mock_aggregate_v1",
+  "rubric_version": "SYNTHETIC_DEMO_NOT_VALIDATED_v0",
+  "source_mode": "deterministic_mock_NOT_REAL_AI",
+  "total_case_dimensions": 4,
+  "total_rating_attempts": 16
+}
